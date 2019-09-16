@@ -1,6 +1,6 @@
 # ++++++ index.html ++++++ 
 
-## Navigation header info
+### Navigation header info
 
 h1 = header, brand name, will always go to **.suggestVote**
 
@@ -8,7 +8,7 @@ h1 = header, brand name, will always go to **.suggestVote**
 
 # ++++++  .suggestVote  ++++++ 
 
-## User is given options to Vote or Suggest 
+### User is given options to Vote or Suggest 
 
 ^^ section with "SUGGEST" and "VOTE NOW!" Buttons
 
@@ -18,7 +18,7 @@ h1 = header, brand name, will always go to **.suggestVote**
 
 # ++++++  .suggestionForm  ++++++ 
 
-## User is given a form to input data
+### User is given a form to input data
 
 #employeeName = user input area for their name
 
@@ -28,6 +28,6 @@ h1 = header, brand name, will always go to **.suggestVote**
 
 # ++++++  .suggestionResults  ++++++ 
 
-## Area that shows all suggestions made. User can vote here.
+### Area that shows all suggestions made. User can vote here.
 
 #suggest = if user does not like the suggestions they can click this to go back to **.suggestionForm**
