@@ -1,10 +1,10 @@
-**# ++++++ index.html ++++++ **
+# ++++++ index.html ++++++ 
 
 h1 = header, brand name, will always go to **.suggestVote**
 
 .navbar-text = small text on top
 
-**# ++++++  .suggestVote  ++++++ **
+# ++++++  .suggestVote  ++++++ 
 
 ^^ section with "SUGGEST" and "VOTE NOW!" Buttons
 
@@ -12,7 +12,7 @@ h1 = header, brand name, will always go to **.suggestVote**
 
 .voteNow = "VOTE NOW! button on first page goes to **.suggestionResults**
 
-**# ++++++  .suggestionForm  ++++++ **
+# ++++++  .suggestionForm  ++++++ 
 
 #employeeName = user input area for their name
 
@@ -20,6 +20,6 @@ h1 = header, brand name, will always go to **.suggestVote**
 
 #suggestSubmit = button to submit/save details in database, goes to **.suggestionResults**
 
-**# ++++++  .suggestionResults  ++++++ **
+# ++++++  .suggestionResults  ++++++ 
 
 #suggest = if user does not like the suggestions they can click this to go back to **.suggestionForm**
