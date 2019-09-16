@@ -8,9 +8,7 @@ h1 = header, brand name, will always go to **.suggestVote**
 
 # ++++++  .suggestVote  ++++++ 
 
-### User is given options to Vote or Suggest 
-
-^^ section with "SUGGEST" and "VOTE NOW!" Buttons
+### User is given "SUGGEST" and "VOTE NOW!" Buttons
 
 .suggest = "SUGGEST!" button on first page, goes to **.suggestionForm**
 
